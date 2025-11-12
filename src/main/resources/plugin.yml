@@ -1,0 +1,63 @@
+name: MinecraftDeathrun
+version: '1.0.0'
+main: com.deathrun.plugin.DeathrunPlugin
+api-version: '1.21'
+author: Deathrun Development
+description: Next-level Deathrun Plugin with 10+ game modes
+
+commands:
+  deathrun:
+    description: Main deathrun command
+    usage: /<command> [subcommand]
+    aliases: [dr, death]
+  drstart:
+    description: Start a deathrun
+    usage: /<command> <deathrun-name>
+  drstop:
+    description: Stop the current deathrun
+    usage: /<command>
+  drjoin:
+    description: Join a deathrun
+    usage: /<command> <deathrun-name>
+  drleave:
+    description: Leave the current deathrun
+    usage: /<command>
+  drcreate:
+    description: Create a new deathrun arena
+    usage: /<command> <name> <type>
+  drdelete:
+    description: Delete a deathrun arena
+    usage: /<command> <name>
+  drsetspawn:
+    description: Set spawn point for deathrun
+    usage: /<command> <runner|death>
+  drcheckpoint:
+    description: Add a checkpoint
+    usage: /<command> add <number>
+  drstats:
+    description: View deathrun statistics
+    usage: /<command> [player]
+  drleaderboard:
+    description: View leaderboards
+    usage: /<command> [type]
+
+permissions:
+  deathrun.*:
+    description: Grants all deathrun permissions
+    default: op
+    children:
+      deathrun.admin: true
+      deathrun.play: true
+      deathrun.create: true
+  deathrun.admin:
+    description: Administrative permissions
+    default: op
+  deathrun.play:
+    description: Permission to play deathruns
+    default: true
+  deathrun.create:
+    description: Permission to create deathruns
+    default: op
+  deathrun.vip:
+    description: VIP features access
+    default: false

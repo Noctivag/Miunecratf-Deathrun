@@ -1,0 +1,87 @@
+# Minecraft Deathrun Plugin Configuration
+
+# General Settings
+settings:
+  prefix: "&8[&cDeathrun&8] &7"
+  max-players-per-game: 20
+  min-players-to-start: 2
+  countdown-seconds: 10
+  enable-statistics: true
+  enable-leaderboards: true
+
+# Game Settings
+game:
+  respawn-delay-seconds: 3
+  max-checkpoints: 10
+  death-player-percentage: 20
+  enable-spectator-mode: true
+  allow-rejoin: true
+  game-timeout-minutes: 30
+
+# Deathrun Types Configuration
+deathrun-types:
+  classic:
+    enabled: true
+    description: "Traditional deathrun with traps"
+    difficulty: MEDIUM
+  speed:
+    enabled: true
+    description: "Fast-paced deathrun with speed boosts"
+    difficulty: HARD
+  parkour:
+    enabled: true
+    description: "Parkour-focused deathrun"
+    difficulty: MEDIUM
+  maze:
+    enabled: true
+    description: "Navigate through deadly mazes"
+    difficulty: HARD
+  obstacle:
+    enabled: true
+    description: "Intense obstacle course"
+    difficulty: HARD
+  lava:
+    enabled: true
+    description: "Lava-filled deathrun"
+    difficulty: EXTREME
+  ice:
+    enabled: true
+    description: "Slippery ice deathrun"
+    difficulty: MEDIUM
+  water:
+    enabled: true
+    description: "Underwater deathrun challenge"
+    difficulty: HARD
+  elytra:
+    enabled: true
+    description: "Flying deathrun with elytra"
+    difficulty: EXTREME
+  mixed:
+    enabled: true
+    description: "Combination of all types"
+    difficulty: EXTREME
+
+# Rewards
+rewards:
+  completion:
+    money: 100
+    experience: 50
+  first-place:
+    money: 500
+    experience: 200
+  checkpoint:
+    experience: 10
+
+# Messages
+messages:
+  game-start: "&aThe deathrun has started! Good luck!"
+  game-end: "&cThe deathrun has ended!"
+  checkpoint-reached: "&aCheckpoint &e#{number} &areached!"
+  death-eliminated: "&cYou were eliminated!"
+  runner-win: "&a&lYou completed the deathrun!"
+  death-win: "&c&lThe Death player wins!"
+  join-game: "&aYou joined the deathrun!"
+  leave-game: "&cYou left the deathrun!"
+  game-full: "&cThis deathrun is full!"
+  not-in-game: "&cYou are not in a deathrun!"
+  already-in-game: "&cYou are already in a deathrun!"
